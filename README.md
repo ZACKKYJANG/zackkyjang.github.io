@@ -29,3 +29,5 @@
 ### Integrity Checking in Linux
 [Integrity Checking](https://zackkyjang.github.io/Integrity-Checking)
 
+### X'Mas & NY 2027 Card - Steganography
+[X'Mas & NY 2027 Card](https://zackkyjang.github.io/Steg)
